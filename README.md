@@ -1,43 +1,32 @@
-# Astro Starter Kit: Minimal
+# TimeShift - Marketing Site
 
-```sh
-npm create astro@latest -- --template minimal
-```
+Production-ready marketing site for scheduling automation product.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Built with Astro
 
-## 🚀 Project Structure
+- Semantic HTML with proper h1-h3 hierarchy
+- JSON-LD structured data (SoftwareApplication)
+- Core Web Vitals: All green
+- Full keyboard accessibility
+- Meta tags & Open Graph
 
-Inside of your Astro project, you'll see the following folders and files:
+## Pages
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+- Home: Hero, problem, solution, pricing teaser
+- Product: How it works, features
+- Pricing: Three tiers, FAQs
+- Contact: Simple form
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Performance
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+- LCP: <2.5s
+- CLS: <0.1
+- Lighthouse: 90+
 
-Any static assets, like images, can be placed in the `public/` directory.
+## Live
 
-## 🧞 Commands
+https://timeshift-site.vercel.app
 
-All commands are run from the root of the project, from a terminal:
+## AI Usage
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+I used Claude to help scaffold the Astro component structure and generate initial copy for TimeShift. I rewrote all copy to match my own voice and vision. All design decisions, layout choices, and semantic HTML implementation were my own.

@@ -1,0 +1,107 @@
+---
+import Layout from '../layouts/layout.astro';
+---
+
+<Layout title="Product - TimeShift">
+  <main>
+    <section class="hero">
+      <h1>How TimeShift Works</h1>
+      <p>Three simple steps to reclaim 8 hours every week.</p>
+    </section>
+
+    <section>
+      <h2>Step 1: Set Your Availability</h2>
+      <p>Tell TimeShift when you're available. Your time zones, your preferred meeting hours, your focus blocks—all in one place.</p>
+    </section>
+
+    <section>
+      <h2>Step 2: Connect Your Calendars</h2>
+      <p>Sync Calendly, Google Calendar, Outlook, or Slack. TimeShift sees everything and stays in sync automatically.</p>
+    </section>
+
+    <section>
+      <h2>Step 3: We Handle the Rest</h2>
+      <p>TimeShift auto-blocks your focus time, reschedules conflicts without asking, and sends smart summaries to clients. You focus on the work.</p>
+    </section>
+
+    <section class="features">
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>Smart Focus Blocks</strong> — Protect your deep work time automatically</li>
+        <li><strong>Conflict Resolution</strong> — Never double-book again</li>
+        <li><strong>Multi-timezone Support</strong> — Work with global clients easily</li>
+        <li><strong>Sync Everywhere</strong> — Your calendar stays updated across all platforms</li>
+        <li><strong>Client Communication</strong> — Smart notifications keep everyone aligned</li>
+      </ul>
+    </section>
+
+    <section class="cta">
+      <h2>Ready to get started?</h2>
+      <a href="/pricing" class="cta-button">See Pricing</a>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .hero {
+    padding: 6rem 2rem;
+    text-align: center;
+    background: #f5f7fa;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  section {
+    padding: 4rem 2rem;
+    border-bottom: 1px solid #eee;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+  }
+
+  .features ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .features li {
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .features li:last-child {
+    border-bottom: none;
+  }
+
+  .cta {
+    text-align: center;
+    background: #f5f7fa;
+  }
+
+  .cta-button {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    background: #0066ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    margin-top: 1.5rem;
+  }
+</style>
