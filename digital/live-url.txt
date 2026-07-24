@@ -1,3 +1,0 @@
-Site: https://timeshift-site.vercel.app
-Hero rebuild: https://timeshift-site.vercel.app/digital/hero-rebuild.html
-
